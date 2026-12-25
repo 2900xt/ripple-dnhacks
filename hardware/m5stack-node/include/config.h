@@ -3,8 +3,9 @@
 // reflashing this from a laptop that is not the one running the API.
 
 // --- network ---------------------------------------------------------------
-#define WIFI_SSID       "ahat_phone"
-#define WIFI_PASS       "sigma1234"
+// Placeholders. Fill in locally and do not commit real values: this repo is public.
+#define WIFI_SSID       "YOUR_WIFI_NAME"
+#define WIFI_PASS       "YOUR_WIFI_PASSWORD"
 
 // The Pi's AP address
 #define API_BASE  "http://172.20.10.2:8000"
